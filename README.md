@@ -25,7 +25,7 @@ The `Book` class represents a book that has a title and page count. The `Coffee`
 - Includes a `tip()` method that prints a message and increases the coffee price by 1.
 
 ## Project Screenshot
-![Bookstore classes and passing tests](screenshots/screenshot.png)
+![Bookstore classes and passing tests](screenshots/Screenshot.png)
 
 ## Tools & Resources
 
