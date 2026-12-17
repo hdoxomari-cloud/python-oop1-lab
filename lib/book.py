@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 
+# Represents a book in the bookstore.
 class Book:
     def __init__(self, title, page_count):
         self.title = title
@@ -16,5 +17,6 @@ class Book:
         else:
             print("page_count must be an integer")
 
+    # Simulates turning a page in the book.
     def turn_page(self):
-        print("Flipping the page...wow, you read fast!")   
+        print("Flipping the page...wow, you read fast!")

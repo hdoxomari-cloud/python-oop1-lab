@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 
+# Represents a coffee object in the bookstore.
 class Coffee:
     def __init__(self, size, price):
         self.size = size
@@ -16,6 +17,7 @@ class Coffee:
         else:
             print("size must be Small, Medium, or Large")
 
+    # Prints a tip message and increases the coffee price by 1.
     def tip(self):
         print("This coffee is great, here’s a tip!")
         self.price += 1
